@@ -1,0 +1,25 @@
+id_tugas,outlet,area,tugas,dikerjakan_oleh,minggu_ke,hari_saran,jam_saran,wajib_foto
+PYK-B01,PYK,Dapur,Kulkas,Kitchen bersama,1,Senin,13:00-17:00,Ya
+PYK-B02,PYK,Dapur,Freezer,Kitchen bersama,1,Selasa,13:00-17:00,Ya
+PYK-B03,PYK,Dapur,Rak barang,Kitchen bersama,1,Rabu,13:00-17:00,Ya
+PYK-B04,PYK,Dapur,Meja penepungan,Kitchen bersama,1,Jumat,13:00-17:00,Ya
+PYK-B05,PYK,Dapur,Kompor,Kitchen bersama,2,Senin,13:00-17:00,Ya
+PYK-B06,PYK,Dapur,Meja menyaus,Kitchen bersama,2,Selasa,13:00-17:00,Ya
+PYK-B07,PYK,Dapur,Meja minuman & nasi,Kitchen bersama,2,Rabu,13:00-17:00,Ya
+PYK-B08,PYK,Dapur,Wastafel,Kitchen bersama,2,Jumat,13:00-17:00,Ya
+PYK-B09,PYK,Kasir,Meja kasir,Kasir,1,Senin,Bebas,Ya
+PYK-B10,PYK,Kasir,Meja customer,Kasir,1,Rabu,Bebas,Ya
+PYK-B11,PYK,Kasir,Pintu masuk,Kasir,2,Senin,Bebas,Ya
+PYK-B12,PYK,Kasir,Teras,Kasir,2,Rabu,Bebas,Ya
+PKU-B01,PKU,Dapur,Kulkas,Kitchen bersama,1,Senin,13:00-17:00,Ya
+PKU-B02,PKU,Dapur,Freezer,Kitchen bersama,1,Selasa,13:00-17:00,Ya
+PKU-B03,PKU,Dapur,Rak barang,Kitchen bersama,1,Rabu,13:00-17:00,Ya
+PKU-B04,PKU,Dapur,Meja penepungan,Kitchen bersama,1,Jumat,13:00-17:00,Ya
+PKU-B05,PKU,Dapur,Kompor,Kitchen bersama,2,Senin,13:00-17:00,Ya
+PKU-B06,PKU,Dapur,Meja menyaus,Kitchen bersama,2,Selasa,13:00-17:00,Ya
+PKU-B07,PKU,Dapur,Meja minuman & nasi,Kitchen bersama,2,Rabu,13:00-17:00,Ya
+PKU-B08,PKU,Dapur,Wastafel,Kitchen bersama,2,Jumat,13:00-17:00,Ya
+PKU-B09,PKU,Kasir,Meja kasir,Kasir,1,Senin,Bebas,Ya
+PKU-B10,PKU,Kasir,Meja customer,Kasir,1,Rabu,Bebas,Ya
+PKU-B11,PKU,Kasir,Pintu masuk,Kasir,2,Senin,Bebas,Ya
+PKU-B12,PKU,Kasir,Teras,Kasir,2,Rabu,Bebas,Ya
