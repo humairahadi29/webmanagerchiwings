@@ -1,0 +1,10 @@
+id_shift,outlet,peran,nama_shift,jam_masuk,jam_pulang,hitung_telat
+SH01,PYK,Kasir,Shift 1,09:00,17:00,Ya
+SH02,PYK,Kasir,Shift 2,16:00,21:00,Ya
+SH03,PYK,Kitchen,Shift 1,09:00,17:00,Ya
+SH04,PYK,Kitchen,Shift 2,13:00,21:00,Ya
+SH05,PYK,Preparation,Fleksibel,,,Tidak
+SH06,PKU,Kasir+Kitchen,Shift 1,08:00,22:00,Ya
+SH07,PKU,Kitchen,Shift 1,08:00,12:00,Ya
+SH08,PKU,Kitchen,Shift 2,12:00,22:00,Ya
+SH09,PKU,Preparation,Fleksibel,,,Tidak
