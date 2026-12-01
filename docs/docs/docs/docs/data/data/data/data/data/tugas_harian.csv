@@ -1,0 +1,9 @@
+id_tugas,outlet,peran,id_shift,tugas,batas_waktu,wajib_foto
+TH01,PYK,Kasir,SH01,Nyapu,17:00,Ya
+TH02,PYK,Kitchen,SH03,Ngepel,17:00,Ya
+TH03,PYK,Kasir,SH02,Nyapu,21:00,Ya
+TH04,PYK,Kasir,SH02,Ngepel,21:00,Ya
+TH05,PYK,Kitchen,SH04,Cuci peralatan,21:00,Ya
+TH06,PKU,Kitchen,SH08,Cuci peralatan,22:00,Ya
+TH07,PKU,Kitchen,SH08,Nyapu,22:00,Ya
+TH08,PKU,Kitchen,SH08,Ngepel,22:00,Ya
