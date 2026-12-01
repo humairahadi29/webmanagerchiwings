@@ -1,0 +1,11 @@
+id_karyawan,nama,outlet,peran,id_shift,wajib_absen,aktif
+K01,Humaira,SEMUA,Owner,,Tidak,Ya
+K02,Rifqi,PYK,Preparation,SH05,Ya,Ya
+K03,Firli,PYK,Kasir,SH01,Ya,Ya
+K04,Kia,PYK,Kasir,SH02,Ya,Ya
+K05,Rezki,PYK,Kitchen,SH03,Ya,Ya
+K06,Fajri,PYK,Kitchen,SH04,Ya,Ya
+K07,Farid,SEMUA,Sosmed,,Tidak,Ya
+K08,Fajran,PKU,Preparation,SH09,Ya,Ya
+K09,Meria,PKU,Kasir;Kitchen,SH06,Ya,Ya
+K10,Amina,PKU,Kitchen,SH08,Ya,Ya
